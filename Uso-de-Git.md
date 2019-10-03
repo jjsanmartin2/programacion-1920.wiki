@@ -1,7 +1,12 @@
 # Conociendo uso de Git
-![imagen historica de loja](https://raw.githubusercontent.com/jjsanmartin2/programacion-1920/master/loja-banner%20(1).jpg)
+
+### Demo
 
 _**Jhandry Sanmartin**_
+
+![imagen representativa de loja](https://raw.githubusercontent.com/jjsanmartin2/programacion-1920/master/loja-banner%20(1).jpg)
+
+<img src="https://raw.githubusercontent.com/jjsanmartin2/programacion-1920/master/loja-banner%20(1).jpg" width="350">
 
 _**Comandos de Git Bash**_
 
