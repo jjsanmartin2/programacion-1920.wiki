@@ -1,0 +1,1 @@
+realizar un trabajo sobre como instalar java y python (con imagenes)
