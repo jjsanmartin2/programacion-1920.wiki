@@ -1,1 +1,0 @@
-realizar una consulta sobre paradigmas de programacion
